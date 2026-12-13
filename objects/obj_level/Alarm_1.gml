@@ -1,4 +1,4 @@
-/// @description Criando pássaros
+  /// @description Criando pássaros
 
 // Eu só crio instâncias caso o jogador ainda não perdeu
 if (global.perdeu) exit;
@@ -7,7 +7,7 @@ if (global.perdeu) exit;
 	var _passaroy = random_range(64, 128 );
 
 	// Definindo um valor aleatório pro alarme
-	var _time = random_range(2, 6);
+	var _time = random_range(2,(6 - global.tempo));
 
 	// Criando as árvores
 	instance_create_layer(704, _passaroy, "passaros", obj_passaro);

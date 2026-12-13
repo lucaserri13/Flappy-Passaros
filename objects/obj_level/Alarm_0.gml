@@ -7,7 +7,7 @@ if (global.perdeu) exit;
 	var _arvorey = random_range(360, 416 );
 
 	// Definindo um valor aleatório pro alarme
-	var _time = random_range(2, 5);
+	var _time = random_range(2, (6 - global.tempo));
 
 	// Criando as árvores
 	instance_create_layer(704, _arvorey, "arvores", obj_arvore);

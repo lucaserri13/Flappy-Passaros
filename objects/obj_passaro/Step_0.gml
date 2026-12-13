@@ -12,8 +12,18 @@ if (passarocolide)
 	exit;
 }
 
-// Indo para a esquerda
-hspeed = -4;
-
 // Destruindo após sair da tela
 if (x < -60) instance_destroy();
+
+// Indo mais devagar caso o player perdeu
+if (global.perdeu) hspeed = -2
+	else
+	{
+		// Indo para a esquerda caso o jogo ainda não acabou
+		if (global.perdeu) exit;
+
+		var _vel = velocidade - global.velocidade
+		hspeed = _vel ;
+	}
+
+

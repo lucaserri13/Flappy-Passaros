@@ -26,7 +26,7 @@ function perdeu(){
 	layer_hspeed("bg_arvore_reflexo", 0);
 	layer_hspeed("bg_agua_reflexo", 0);
 }
-
+	
 // Iniciando variáveis globais
 #region variáveis globais
 
@@ -47,6 +47,16 @@ function perdeu(){
 	
 	// Array é uma variável que pode ter vários valores
 	global.lista_pontos = [100, 250, 500, 800, 1200, 1800, 2500, 3500, 5000]
-
 	
+	// Velocidade dos obstáculos
+	global.velocidade = 0;
+	
+	// Tempo de spawn dos inimigos
+	global.tempo = 0;
+	
+	// Coletáveis
+	global.coletaveis = 0;
+	
+	// Pitch
+	global.pitch = 0.6;
 #endregion

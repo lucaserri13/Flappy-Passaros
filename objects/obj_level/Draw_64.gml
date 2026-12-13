@@ -12,6 +12,9 @@ draw_set_font(fnt_font);
 
 	// Desentando o texto
 	draw_text(14, 21, "pontuação: " + string(_arredondar));
+	
+	
+	draw_text(14, 61, "coletáveis: " + string(global.coletaveis));
 
 #endregion
 
@@ -22,12 +25,16 @@ draw_set_halign(fa_middle);
 
 	// Desenhando o level
 	var _meiodatela =  window_get_width() / 2;
+	if (global.pontos < 5000)
 	draw_sprite_ext(spr_numeros, global.level, _meiodatela, 30, 2, 2, 0, c_white, 1);
+	else draw_sprite_ext(spr_numeros, 0, _meiodatela, 30, 2, 2, 0, c_white, 1);
 
 	// Desenhando a quantidade de pontos necessário para subir de level
 	var _level = global.level - 1;
 	_arredondar = round(global.lista_pontos[_level] - global.pontos);
+	if (global.pontos < 5000)
 	draw_text(_meiodatela, 60, string(_arredondar));
+		else draw_text(_meiodatela, 60, "inf");
 
 #endregion
 
