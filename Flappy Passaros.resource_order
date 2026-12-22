@@ -1,15 +1,17 @@
 {
   "FolderOrderSettings":[
+    {"name":"Coletavel","order":1,"path":"folders/Objects/Coletavel.yy",},
+    {"name":"Obstáculos","order":2,"path":"folders/Objects/Obstáculos.yy",},
     {"name":"Passaros","order":1,"path":"folders/Sprites/Gameplay/Passaros.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"nt_aula_02","order":1,"path":"notes/nt_aula_02/nt_aula_02.yy",},
     {"name":"nt_aula_03","order":2,"path":"notes/nt_aula_03/nt_aula_03.yy",},
     {"name":"nt_aula_04","order":3,"path":"notes/nt_aula_04/nt_aula_04.yy",},
-    {"name":"obj_arvore","order":1,"path":"objects/obj_arvore/obj_arvore.yy",},
-    {"name":"obj_coletavel","order":4,"path":"objects/obj_coletavel/obj_coletavel.yy",},
+    {"name":"nt_aula_05","order":4,"path":"notes/nt_aula_05/nt_aula_05.yy",},
+    {"name":"obj_coletavel_exp","order":1,"path":"objects/obj_coletavel_exp/obj_coletavel_exp.yy",},
     {"name":"obj_level","order":3,"path":"objects/obj_level/obj_level.yy",},
-    {"name":"obj_passaro","order":2,"path":"objects/obj_passaro/obj_passaro.yy",},
+    {"name":"obj_passaro","order":1,"path":"objects/obj_passaro/obj_passaro.yy",},
     {"name":"spr_carcara","order":1,"path":"sprites/spr_carcara/spr_carcara.yy",},
     {"name":"spr_coletavel","order":2,"path":"sprites/spr_coletavel/spr_coletavel.yy",},
     {"name":"spr_coruja","order":3,"path":"sprites/spr_coruja/spr_coruja.yy",},

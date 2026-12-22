@@ -5,6 +5,13 @@ if (global.perdeu)
 	if (y > 0)
 	image_angle += 15;
 		else y-= 2;
+	
+	var _musica1 = audio_sound_get_pitch(snd_music01)
+	var _musica2 = audio_sound_get_pitch(snd_music02)
+	var _lerp1 = lerp(_musica1, 0, 0.025)
+	var _lerp2 = lerp(_musica2, 0, 0.025)
+	audio_sound_pitch(snd_music01, _lerp1)
+	audio_sound_pitch(snd_music02, _lerp2)
 		
 	exit;
 }
