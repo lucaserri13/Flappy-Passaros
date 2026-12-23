@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_caixa",
+  "%Name":"spr_botao",
   "bboxMode":0,
   "bbox_bottom":65,
   "bbox_left":0,
@@ -23,9 +23,28 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"87e0abf8-124a-4b6e-99d7-4f6d87837eca","blendMode":0,"displayName":"default","isLocked":false,"name":"87e0abf8-124a-4b6e-99d7-4f6d87837eca","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_caixa",
-  "nineSlice":null,
-  "origin":0,
+  "name":"spr_botao",
+  "nineSlice":{
+    "$GMNineSliceData":"",
+    "bottom":23,
+    "enabled":true,
+    "guideColour":[4294902015,4294902015,4294902015,4294902015,],
+    "highlightColour":1728023040,
+    "highlightStyle":0,
+    "left":17,
+    "resourceType":"GMNineSliceData",
+    "resourceVersion":"2.0",
+    "right":17,
+    "tileMode":[
+      1,
+      1,
+      1,
+      1,
+      1,
+    ],
+    "top":23,
+  },
+  "origin":4,
   "parent":{
     "name":"Hud",
     "path":"folders/Sprites/Hud.yy",
@@ -35,7 +54,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_caixa",
+    "%Name":"spr_botao",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -59,7 +78,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_caixa",
+    "name":"spr_botao",
     "playback":1,
     "playbackSpeed":10.0,
     "playbackSpeedType":0,
@@ -71,20 +90,20 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c3aaacef-aa7b-4139-9e5c-77fcca5f91d9","path":"sprites/spr_caixa/spr_caixa.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c3aaacef-aa7b-4139-9e5c-77fcca5f91d9","path":"sprites/spr_botao/spr_botao.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"1d6db15b-379a-4bb6-930f-bd1812f49b37","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"abc4bce5-cc48-4551-b7bb-79da54c9b5e7","path":"sprites/spr_caixa/spr_caixa.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"abc4bce5-cc48-4551-b7bb-79da54c9b5e7","path":"sprites/spr_botao/spr_botao.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"47822b4c-1595-47e9-96d6-7217f48bb947","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"13a9b054-3219-48bc-a687-1d05cd7fd8f5","path":"sprites/spr_caixa/spr_caixa.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"13a9b054-3219-48bc-a687-1d05cd7fd8f5","path":"sprites/spr_botao/spr_botao.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"4d5e4814-5f36-4074-b489-e69ffd218c7d","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":0,
-    "yorigin":0,
+    "xorigin":33,
+    "yorigin":33,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

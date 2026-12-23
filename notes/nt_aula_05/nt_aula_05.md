@@ -80,3 +80,59 @@ Para a esquerda do fps terá um botão com um símbolo de + chamado record key, 
 utilizado para animações, também tem um botão para remover keys
 
 Você pode ver as propriedades de cada key ao por a barra amarela em cima delas
+
+/////////////////////////////////////////////////////////////////////////////////////////////
+
+046 - Iniciando os botões
+
+Nine Slice funciona melhor se os valores de left forem iguais aos valores de right
+e se os valores de top forem iguais aos valores de bottom.
+
+Atividade:
+- Fazer o botão se desenhar
+- Fazer uma fonte para o botão
+- Fazer o botão desenhar o texto dele
+- Use a fonte no texto do botão
+
+/////////////////////////////////////////////////////////////////////////////////////////////
+
+047 - Resolução da atividade
+
+No alinhamento horizontal de um draw (draw_set_halign): 
+- "0" é esquerda
+- "1" é centro
+- "2" é direita
+
+No alinhamento vertical de um draw (draw_set_valign): 
+- "0" é em cima
+- "1" é meio
+- "2" é em baixo
+
+Para resetar um draw_set basta colocar o valor como "-1".
+
+Atividade: faça com que o draw set font use a variável "fonte" que foi criada no variable definition
+
+/////////////////////////////////////////////////////////////////////////////////////////////
+
+049 - Iniciando o efeito do botão
+
+Para multiplicar um valor por uma porcentagem basta apenas usar números quebrados.
+
+Se eu quiser adicionar o valor a uma porcentagem eu aumento o valor com o número quebrado 
+(por exemplo se quero aumentar 20% eu faço valor * 1.2, já que 1 é o valor normal 100%
+e 0.2 é o que serve como os 20% a mais)
+
+Se eu quiser subtrair o valor a uma porcentagem eu diminuo o valor e o torno em um número quebrado
+(por exemplo se quero subtrair 20% eu faço valor * 0.8, já que 1 - 0.2 é 0.8)
+
+Atividade: diminuir a escala Y em 30%
+
+/////////////////////////////////////////////////////////////////////////////////////////////
+
+050 - Melhorando o efeito do botão
+
+Atividade: quando eu clicar no botão ele vai ter o efeito inverso do efeito de passar o mouse por cima.
+
+//////////////////////////////////////////////////////////////////////////////////////////
+
+FIM DAS AULAS, AS PRÓXIMAS AULAS ESTARÃO NO DOCUMENTO "nt_aula_06"
