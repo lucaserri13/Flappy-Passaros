@@ -38,6 +38,7 @@
   },
   "name":"Flappy Passaros",
   "resources":[
+    {"id":{"name":"fnt_font_titulo","path":"fonts/fnt_font_titulo/fnt_font_titulo.yy",},},
     {"id":{"name":"fnt_font","path":"fonts/fnt_font/fnt_font.yy",},},
     {"id":{"name":"nt_analise","path":"notes/nt_analise/nt_analise.yy",},},
     {"id":{"name":"nt_aula_01","path":"notes/nt_aula_01/nt_aula_01.yy",},},
@@ -53,8 +54,10 @@
     {"id":{"name":"obj_level","path":"objects/obj_level/obj_level.yy",},},
     {"id":{"name":"obj_passaro","path":"objects/obj_passaro/obj_passaro.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"scr_globais","path":"scripts/scr_globais/scr_globais.yy",},},
+    {"id":{"name":"sq_inicio","path":"sequences/sq_inicio/sq_inicio.yy",},},
     {"id":{"name":"snd_levelup","path":"sounds/snd_levelup/snd_levelup.yy",},},
     {"id":{"name":"snd_music01","path":"sounds/snd_music01/snd_music01.yy",},},
     {"id":{"name":"snd_music02","path":"sounds/snd_music02/snd_music02.yy",},},
@@ -82,6 +85,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},},
     {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
   ],
   "templateType":"game",

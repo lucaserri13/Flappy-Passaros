@@ -13,8 +13,8 @@ draw_set_font(fnt_font);
 	// Desentando o texto
 	draw_text(14, 21, "pontuação: " + string(_arredondar));
 	
-	
-	draw_text(14, 61, "coletáveis: " + string(global.coletaveis));
+	draw_sprite_stretched(spr_icon_coletavel, 0, 14, 45, 48, 32);
+	draw_text(64, 61, ": " + string(global.coletaveis));
 
 #endregion
 
