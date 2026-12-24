@@ -16,3 +16,4 @@
 layer_hspeed("bg_arvores", 0);
 layer_hspeed("bg_arvore_reflexo", 0);
 layer_hspeed("bg_agua_reflexo", 0);
+

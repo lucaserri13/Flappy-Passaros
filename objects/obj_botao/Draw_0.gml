@@ -16,7 +16,7 @@ draw_self();
 #endregion
 
 // Desenhando texto
-draw_text_transformed(x, y, texto, 2, 2, 0);
+draw_text_transformed(x, y, texto, texto_x, texto_y, 0);
 
 #region Resetando formatação
 

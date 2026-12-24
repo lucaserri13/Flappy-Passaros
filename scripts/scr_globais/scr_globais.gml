@@ -25,6 +25,15 @@ function perdeu(){
 	layer_hspeed("bg_arvores", 0);
 	layer_hspeed("bg_arvore_reflexo", 0);
 	layer_hspeed("bg_agua_reflexo", 0);
+	layer_sequence_create("transicao", 0, 0, sq_fadeout);
+}
+	
+function mudar_sala(){
+	
+if (room == rm_jogo) room_goto(rm_inicio);
+	else room_goto(rm_jogo);
+	global.click = 0;
+
 }
 	
 // Iniciando variáveis globais
@@ -59,4 +68,8 @@ function perdeu(){
 	
 	// Pitch
 	global.pitch = 0.6;
+	
+	// Click dos botões
+	global.click = false;
+	
 #endregion

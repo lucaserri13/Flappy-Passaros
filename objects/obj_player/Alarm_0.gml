@@ -1,2 +1,2 @@
 //Reiniciando a room
-room_goto(rm_inicio);
+//room_goto(rm_inicio);

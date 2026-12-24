@@ -61,6 +61,8 @@
     {"id":{"name":"rm_inicio","path":"rooms/rm_inicio/rm_inicio.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"scr_globais","path":"scripts/scr_globais/scr_globais.yy",},},
+    {"id":{"name":"sq_fadein","path":"sequences/sq_fadein/sq_fadein.yy",},},
+    {"id":{"name":"sq_fadeout","path":"sequences/sq_fadeout/sq_fadeout.yy",},},
     {"id":{"name":"sq_inicio","path":"sequences/sq_inicio/sq_inicio.yy",},},
     {"id":{"name":"snd_levelup","path":"sounds/snd_levelup/snd_levelup.yy",},},
     {"id":{"name":"snd_music01","path":"sounds/snd_music01/snd_music01.yy",},},
