@@ -9,6 +9,7 @@
 	// Definindo um valor para o voo.
 	voo = 5;
 	
+	sprite_index = global.passaro
 
 #endregion
 

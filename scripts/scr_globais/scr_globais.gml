@@ -3,6 +3,10 @@ function perdeu(){
 	// Perdendo
 	global.perdeu = true;
 	
+	// Definindo o destino para ser o menu
+	global.destino = rm_inicio;
+	
+	
 	// Fazendo tudo parar
 	with(all)
 	{
@@ -29,13 +33,15 @@ function perdeu(){
 }
 	
 function mudar_sala(){
-	
-if (room == rm_jogo) room_goto(rm_inicio);
-	else room_goto(rm_jogo);
-	global.click = 0;
-
+	if not (global.saindo)
+	room_goto(global.destino);
+	else game_end()
+	global.transicao = true;
 }
 	
+function termina_transicao(){
+	global.transicao = false
+}
 // Iniciando variáveis globais
 #region variáveis globais
 
@@ -64,12 +70,25 @@ if (room == rm_jogo) room_goto(rm_inicio);
 	global.tempo = 0;
 	
 	// Coletáveis
-	global.coletaveis = 0;
+	global.coletaveis = 30;
 	
 	// Pitch
 	global.pitch = 0.6;
 	
-	// Click dos botões
-	global.click = false;
+	// Destino
+	global.destino = rm_inicio;
+	
+	// Saindo do jogo
+	global.saindo = false;
+	
+	// Transição
+	global.transicao = false;
+	
+	// Passaro atual
+	global.passaro = spr_arara
+	
+	// Desbloqueados
+	global.carcara = false;
+	global.coruja = false;
 	
 #endregion

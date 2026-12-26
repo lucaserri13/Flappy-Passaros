@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_carcara",
-    "path":"sprites/spr_carcara/spr_carcara.yy",
+    "name":"spr_carcara_inimigo",
+    "path":"sprites/spr_carcara_inimigo/spr_carcara_inimigo.yy",
   },
   "spriteMaskId":null,
   "visible":true,

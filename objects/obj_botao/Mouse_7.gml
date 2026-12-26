@@ -1,6 +1,9 @@
-if (global.click = true) exit;
+if (global.transicao = true) exit;
 
-global.click = true;
+global.transicao = true;
+
+if not (texto == "SAIR") global.destino = destino
+else global.saindo = true;
+
 layer_sequence_create("transicao", 0, 0, sq_fadeout);
-alarm[0] = game_get_speed(gamespeed_fps);
 
