@@ -25,6 +25,8 @@ draw_set_halign(fa_middle);
 
 	// Desenhando o level
 	var _meiodatela =  window_get_width() / 2;
+	if window_get_fullscreen() _meiodatela = room_width/2 + 130
+	
 	if (global.pontos < 5000)
 	draw_sprite_ext(spr_numeros, global.level, _meiodatela, 30, 2, 2, 0, c_white, 1);
 	else draw_sprite_ext(spr_numeros, 0, _meiodatela, 30, 2, 2, 0, c_white, 1);

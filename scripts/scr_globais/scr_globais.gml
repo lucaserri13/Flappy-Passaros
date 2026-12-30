@@ -6,6 +6,19 @@ function perdeu(){
 	// Definindo o destino para ser o menu
 	global.destino = rm_inicio;
 	
+	if (global.pontos > global.pontos_record)
+	global.pontos_record = global.pontos;
+	
+	var _arara = choose(snd_arara,snd_arara1)
+	var _coruja = choose(snd_coruja,snd_coruja1)
+	var _carcara = choose(snd_carcara,snd_carcara1)
+	
+	if (global.passaro == spr_arara)
+	audio_play_sound(_arara, 1, 0, 1, 0, random_range(0.9, 1.1));
+	else if (global.passaro == spr_coruja)
+	audio_play_sound(_coruja, 1, 0, 1, 0, random_range(0.9, 1.1));
+	else if (global.passaro == spr_carcara)
+	audio_play_sound(_carcara, 1, 0, 1, 0, random_range(0.9, 1.1));
 	
 	// Fazendo tudo parar
 	with(all)
@@ -100,5 +113,8 @@ layer_enable_fx("passaros", global.efeitos_ativos)
 	
 	// Efeitos
 	global.efeitos_ativos = true;
+	
+	// Record
+	global.pontos_record = 0;
 	
 #endregion

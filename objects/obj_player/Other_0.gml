@@ -20,6 +20,7 @@ if (y < room_height/2)
 		vspeed = -15;
 		hspeed = 0;
 		gravity = 1;
+		audio_play_sound(snd_cainochao, 1, 0, 1, 0, random_range(0.9, 1.1));
 	}
 	
 #endregion

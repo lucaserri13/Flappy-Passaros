@@ -23,6 +23,9 @@ if (global.perdeu)
 	{
 		// Voando para cima contra a gravidade.
 		vspeed = -voo;
+		
+		var _asa = choose(snd_bateasa,snd_bateasa1)
+		audio_play_sound(_asa, 1, 0, 1, 0, random_range(0.9, 1.1));
 
 		// Criando a gravidade do player
 		gravity = grav;
