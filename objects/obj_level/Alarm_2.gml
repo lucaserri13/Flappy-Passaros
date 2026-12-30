@@ -10,7 +10,7 @@ if (global.perdeu) exit;
 	var _time = random_range(6,(6 - global.tempo));
 
 	// Criando as árvores
-	instance_create_layer(704, _coletavely, "player", obj_coletavel);
+	instance_create_layer(704, _coletavely, "coletavel", obj_coletavel);
 
 // Reiniciando o alarme
 alarm[2] = game_get_speed(gamespeed_fps) * _time;

@@ -1,3 +1,7 @@
+
+show_debug_overlay(true)
+
+
 // Função que faz o jogador perder.
 function perdeu(){
 	// Perdendo
