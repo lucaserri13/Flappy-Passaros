@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"nt_aula_09",
+  "name":"nt_aula_09",
+  "parent":{
+    "name":"Aulas",
+    "path":"folders/Notes/Aulas.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

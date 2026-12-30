@@ -81,3 +81,20 @@ Feito
 //////////////////////////////////////////////////////////////////////////////////////////
 
 079 - Efeito de brilho
+
+//////////////////////////////////////////////////////////////////////////////////////////
+
+080 - Debug overlay
+
+Você pode ver o framerate do jogo usando o código "show_debug_overlay(true)". 
+Ele faz aparecer um "hudzinho" dentro do jogo que fica por cima de tudo, e nele
+você pode pegar várias informações para debug, como quantos frames o jogo
+está alcançando.
+
+Efeitos podem pesar bastante no framerate, logo usar esse comando permite fazer
+testes para ver que efeito pesa mais e qual não é tão impactante, permitindo
+otimizar o jogo.
+
+//////////////////////////////////////////////////////////////////////////////////////////
+
+FIM DAS AULAS, AS PRÓXIMAS AULAS ESTARÃO NO DOCUMENTO "nt_aula_09"

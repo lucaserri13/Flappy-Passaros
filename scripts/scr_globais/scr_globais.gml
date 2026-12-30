@@ -1,7 +1,3 @@
-
-show_debug_overlay(true)
-
-
 // Função que faz o jogador perder.
 function perdeu(){
 	// Perdendo
@@ -46,6 +42,13 @@ function mudar_sala(){
 function termina_transicao(){
 	global.transicao = false
 }
+	
+function muda_efeitos(){
+	layer_enable_fx("folhas", global.efeitos_ativos)
+layer_enable_fx("efeito", global.efeitos_ativos)
+layer_enable_fx("coletavel", global.efeitos_ativos)
+layer_enable_fx("passaros", global.efeitos_ativos)
+}
 // Iniciando variáveis globais
 #region variáveis globais
 
@@ -74,7 +77,7 @@ function termina_transicao(){
 	global.tempo = 0;
 	
 	// Coletáveis
-	global.coletaveis = 30;
+	global.coletaveis = 0;
 	
 	// Pitch
 	global.pitch = 0.6;
@@ -94,5 +97,8 @@ function termina_transicao(){
 	// Desbloqueados
 	global.carcara = false;
 	global.coruja = false;
+	
+	// Efeitos
+	global.efeitos_ativos = true;
 	
 #endregion

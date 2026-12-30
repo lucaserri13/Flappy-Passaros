@@ -16,6 +16,8 @@
     {"name":"nt_aula_06","order":5,"path":"notes/nt_aula_06/nt_aula_06.yy",},
     {"name":"nt_aula_07","order":6,"path":"notes/nt_aula_07/nt_aula_07.yy",},
     {"name":"nt_aula_08","order":7,"path":"notes/nt_aula_08/nt_aula_08.yy",},
+    {"name":"nt_aula_09","order":8,"path":"notes/nt_aula_09/nt_aula_09.yy",},
+    {"name":"obj_botao_efeitos","order":6,"path":"objects/obj_botao_efeitos/obj_botao_efeitos.yy",},
     {"name":"obj_botao_loja","order":5,"path":"objects/obj_botao_loja/obj_botao_loja.yy",},
     {"name":"obj_botao","order":4,"path":"objects/obj_botao/obj_botao.yy",},
     {"name":"obj_coletavel_exp","order":1,"path":"objects/obj_coletavel_exp/obj_coletavel_exp.yy",},
